@@ -21,8 +21,6 @@ Diseño herramientas a la medida de quienes las usan. En una librería, el equip
 
 **Qué hago:** sitios para empresas, tiendas en línea, aplicaciones web con panel de administración propio, plataformas de membresía y cursos, campañas de correo, velocidad y SEO. También me encargo del dominio y el hospedaje.
 
-**En números:** los 37 sitios activos que administro suman ≈680 mil visitas estimadas en 2026, más de 230 mil desde Google. Es una estimación de Google Analytics con base en septiembre a noviembre.
-
 Trabajo desde Tijuana, de forma remota, en español o en inglés. ¿Tienes un proyecto? Escríbeme a [hola@emachuca.me](mailto:hola@emachuca.me).
 
 </details>
@@ -78,17 +76,6 @@ Most of my client code is private, but the sites are live. Click any of them to 
     </td>
   </tr>
 </table>
-
-### Get info
-
-| Kind | Numbers |
-| --- | --- |
-| **Sites launched** | 30+ |
-| **Visits** | ≈680K in 2026, about 57K a month |
-| **From Google** | 230K+ organic search visits |
-| **Conversions** | ≈27K form fills, WhatsApp clicks and more |
-
-<sub>Source: Google Analytics, 37 active sites I manage. 2026 estimate based on September to November.</sub>
 
 ### New message
 
