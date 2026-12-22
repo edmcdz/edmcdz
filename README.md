@@ -1,7 +1,7 @@
 [![Edgar Machuca — Web Developer, Tijuana, México](assets/desktop.svg)](https://emachuca.me/en/)
 
 <p align="center">
-  <a href="https://emachuca.me/en/">Portfolio</a> · <a href="https://emachuca.me/">Portafolio</a> · <a href="https://emachuca.me/#contacto">emachuca.me</a>
+  <a href="https://emachuca.me/en/">Portfolio</a> · <a href="https://emachuca.me/">Portafolio</a> · <a href="https://emachuca.me/en/#contact">Contact</a> · <a href="https://emachuca.me/#contacto">Contacto</a>
 </p>
 
 > If the platform can’t do it, I build it.
@@ -21,7 +21,7 @@ Diseño herramientas a la medida de quienes las usan. En una librería, el equip
 
 **Qué hago:** sitios para empresas, tiendas en línea, aplicaciones web con panel de administración propio, plataformas de membresía y cursos, campañas de correo, velocidad y SEO. También me encargo del dominio y el hospedaje.
 
-Trabajo desde Tijuana, de forma remota, en español o en inglés. ¿Tienes un proyecto? Escríbeme a [emachuca.me](https://emachuca.me/#contacto).
+Trabajo desde Tijuana, de forma remota, en español o en inglés. ¿Tienes un proyecto? Escríbeme desde la [sección de contacto de mi sitio](https://emachuca.me/#contacto).
 
 </details>
 
@@ -79,7 +79,7 @@ Most of my client code is private, but the sites are live. Click any of them to 
 
 ### New message
 
-I’m based in Tijuana and work remotely with clients in Mexico, the US and beyond, in English or Spanish. Have a project in mind? Write to me at [emachuca.me](https://emachuca.me/#contacto).
+I’m based in Tijuana and work remotely with clients in Mexico, the US and beyond, in English or Spanish. Have a project in mind? Get in touch through the [contact section on my site](https://emachuca.me/en/#contact).
 
 ---
 
