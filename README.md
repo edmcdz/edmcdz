@@ -19,24 +19,80 @@ Llevo más de 10 años diseñando y desarrollando sitios para negocios de Méxic
 
 Diseño herramientas a la medida de quienes las usan. En una librería, el equipo puede gestionar ventas e inventario desde un mismo panel. En una revista digital, los autores suben sus artículos y los editores los revisan y aprueban antes de publicarlos. Y en un portafolio profesional, cada proyecto se puede actualizar en unos cuantos clics.
 
+**Qué hago:** sitios para empresas, tiendas en línea, aplicaciones web con panel de administración propio, plataformas de membresía y cursos, campañas de correo, velocidad y SEO. También me encargo del dominio y el hospedaje.
+
+**En números:** los 37 sitios activos que administro suman ≈680 mil visitas estimadas en 2026, más de 230 mil desde Google. Es una estimación de Google Analytics con base en septiembre a noviembre.
+
+Trabajo desde Tijuana, de forma remota, en español o en inglés. ¿Tienes un proyecto? Escríbeme a [hola@emachuca.me](mailto:hola@emachuca.me).
+
 </details>
 
 ### About this developer
 
 | What I build | Tools I use |
 | --- | --- |
-| Custom plugins & websites | `WordPress` `PHP` `JavaScript` `ACF` |
+| Business websites & custom plugins | `WordPress` `PHP` `JavaScript` `ACF` |
 | Online stores & checkout flows | `WooCommerce` `Shopify` `Stripe` |
-| Web apps & integrations | `Cloudflare Workers` `REST APIs` |
+| Web apps with their own admin panel | `Cloudflare Workers` `REST APIs` |
+| Membership & online course platforms | `WordPress` |
+| Email campaigns & automations | `Brevo` `Mailchimp` |
+| Speed, SEO & measurement | `Google Analytics` |
 
 ### Selected work
 
-Most of my client code is private. Here are a few sites you can explore.
+Most of my client code is private, but the sites are live. Click any of them to take a look.
 
-**[Lessard Design](https://lessarddesign.com/)** · Architecture & planning
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://alur-arquitectos.com/"><img src="assets/work/alur-1bit.png" alt="ALUR Arquitectos website" width="100%"></a><br>
+      <strong><a href="https://alur-arquitectos.com/">ALUR Arquitectos</a></strong><br>
+      <sub>Architecture studio in Baja California, with online quote requests</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://jnpcomerciointernacional.mx/"><img src="assets/work/jnp-1bit.png" alt="JNP Comercio Internacional website" width="100%"></a><br>
+      <strong><a href="https://jnpcomerciointernacional.mx/">JNP Comercio Internacional</a></strong><br>
+      <sub>Customs and logistics between Mexico and the US</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://lessarddesign.com/"><img src="assets/work/lessard-1bit.png" alt="Lessard Design website" width="100%"></a><br>
+      <strong><a href="https://lessarddesign.com/">Lessard Design</a></strong><br>
+      <sub>Architecture, planning and interiors for multifamily housing</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://lakelinganoreliving.com/"><img src="assets/work/lake-linganore-1bit.png" alt="Lake Linganore Living website" width="100%"></a><br>
+      <strong><a href="https://lakelinganoreliving.com/">Lake Linganore Living</a></strong><br>
+      <sub>Lakeside residential community in Maryland</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://infinitehorizons.travel/"><img src="assets/work/infinite-horizons-1bit.png" alt="Infinite Horizons Travel website" width="100%"></a><br>
+      <strong><a href="https://infinitehorizons.travel/">Infinite Horizons Travel</a></strong><br>
+      <sub>Luxury travel advisory, with points and miles bookings</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://55hilltop.com/"><img src="assets/work/hilltop-1bit.png" alt="Hilltop website" width="100%"></a><br>
+      <strong><a href="https://55hilltop.com/">Hilltop</a></strong><br>
+      <sub>55+ community of 80 villa homes in Virginia</sub>
+    </td>
+  </tr>
+</table>
 
-- [ALUR Arquitectos](https://alur-arquitectos.com/) · Architecture studio in Tijuana
-- [JNP Comercio Internacional](https://jnpcomerciointernacional.mx/) · Customs & logistics
+### Get info
+
+| Kind | Numbers |
+| --- | --- |
+| **Sites launched** | 30+ |
+| **Visits** | ≈680K in 2026, about 57K a month |
+| **From Google** | 230K+ organic search visits |
+| **Conversions** | ≈27K form fills, WhatsApp clicks and more |
+
+<sub>Source: Google Analytics, 37 active sites I manage. 2026 estimate based on September to November.</sub>
+
+### New message
+
+I’m based in Tijuana and work remotely with clients in Mexico, the US and beyond, in English or Spanish. Have a project in mind? Write to me at [hola@emachuca.me](mailto:hola@emachuca.me).
 
 ---
 
