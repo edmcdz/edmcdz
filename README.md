@@ -1,4 +1,4 @@
-[![Edgar Machuca — Web Developer, Tijuana, México](assets/desktop.svg)](https://emachuca.me/en/)
+[![Edgar M. — Web Developer, Tijuana, México](assets/desktop.svg)](https://emachuca.me/en/)
 
 <p align="center">
   <a href="https://emachuca.me/en/">Portfolio</a> · <a href="https://emachuca.me/">Portafolio</a> · <a href="https://emachuca.me/en/#contact">Contact</a> · <a href="https://emachuca.me/#contacto">Contacto</a>
