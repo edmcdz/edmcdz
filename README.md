@@ -21,9 +21,10 @@ Diseño herramientas a la medida de quienes las usan. En una librería, el equip
 
 **Qué hago:** sitios para empresas, tiendas en línea, aplicaciones web con panel de administración propio, plataformas de membresía y cursos, campañas de correo, velocidad y SEO. También me encargo del dominio y el hospedaje.
 
-[![Ve mi portafolio completo en emachuca.me: más de 30 sitios publicados](assets/portfolio-es.svg)](https://emachuca.me/#portafolio)
-
-[![¿Tienes un proyecto en mente? Escríbeme desde emachuca.me](assets/contact-es.svg)](https://emachuca.me/#contacto)
+<p align="center">
+  <a href="https://emachuca.me/#portafolio"><img src="assets/portfolio-es-v2.svg" alt="Ve mi portafolio completo en emachuca.me: más de 30 sitios publicados" width="418"></a>
+  <a href="https://emachuca.me/#contacto"><img src="assets/contact-es-v2.svg" alt="¿Tienes un proyecto en mente? Escríbeme desde emachuca.me" width="418"></a>
+</p>
 
 </details>
 
@@ -38,9 +39,10 @@ Diseño herramientas a la medida de quienes las usan. En una librería, el equip
 | Email campaigns & automations | `Brevo` `Mailchimp` |
 | Speed, SEO & measurement | `Google Analytics` |
 
-[![Open my full portfolio on emachuca.me: 30+ sites launched](assets/portfolio-en.svg)](https://emachuca.me/en/#work)
-
-[![Have a project in mind? Get in touch on emachuca.me](assets/contact-en.svg)](https://emachuca.me/en/#contact)
+<p align="center">
+  <a href="https://emachuca.me/en/#work"><img src="assets/portfolio-en-v2.svg" alt="Open my full portfolio on emachuca.me: 30+ sites launched" width="418"></a>
+  <a href="https://emachuca.me/en/#contact"><img src="assets/contact-en-v2.svg" alt="Have a project in mind? Get in touch on emachuca.me" width="418"></a>
+</p>
 
 ---
 

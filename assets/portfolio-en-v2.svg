@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="272" viewBox="0 0 480 272">
+<title>See my full portfolio on emachuca.me</title>
+<style>text{font-family:monospace;font-weight:bold;fill:#141414}.cur{animation:m 7s ease-in-out infinite}.btn{animation:b 7s step-end infinite}.lbl{animation:l 7s step-end infinite}@keyframes m{0%,12%{transform:translate(-70px,42px)}38%,80%{transform:none}100%{transform:translate(-70px,42px)}}@keyframes b{0%,44%{fill:#fffef7}45%{fill:#141414}51%{fill:#fffef7}}@keyframes l{0%,44%{fill:#141414}45%{fill:#fffef7}51%{fill:#141414}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#dddcd4"/><path d="M0 0h2v2H0zM2 2h2v2H2z" fill="#999a95"/></pattern></defs>
+<rect x="1.5" y="1.5" width="477" height="269" rx="8" fill="url(#dots)" stroke="#141414" stroke-width="2.5"/>
+<g stroke="#141414" stroke-width="2.5" fill="#fffef7"><rect x="25" y="23" width="436" height="232" fill="#141414"/><rect x="20" y="18" width="436" height="232"/><path d="M20 46H456"/>
+<path stroke-width="1.5" d="M52 24H446M52 28H446M52 32H446M52 36H446M52 40H446"/><rect x="29" y="24.5" width="15" height="15" stroke-width="2"/><rect x="185.0" y="21" width="106" height="22" stroke="none"/><path stroke-width="2" d="M435 249l20-20m-13 20 13-13m-6 13 6-6"/></g>
+<text x="238" y="37.5" text-anchor="middle" font-size="16">Projects</text>
+<text x="34" y="96" font-size="40" letter-spacing="-1.5">30+ sites</text>
+<text x="36" y="124" font-size="17">See what I’ve built.</text>
+<rect x="284" y="68" width="156" height="50" rx="12" fill="#fffef7" stroke="#141414" stroke-width="4"/>
+<rect class="btn" x="289" y="73" width="146" height="40" rx="8" fill="#fffef7" stroke="#141414" stroke-width="2"/>
+<text class="lbl" x="362.0" y="98.0" text-anchor="middle" font-size="15">Open portfolio</text>
+<g transform="translate(52 154)"><path d="M0 0h23l7 7h30v36H0z" transform="translate(4 4)" fill="#141414"/><path d="M0 0h23l7 7h30v36H0zM0 14h60" fill="#fffef7" stroke="#141414" stroke-width="2.5"/><text x="30" y="67" text-anchor="middle" font-size="13.5">Architecture</text></g>
+<g transform="translate(156 154)"><path d="M0 0h23l7 7h30v36H0z" transform="translate(4 4)" fill="#141414"/><path d="M0 0h23l7 7h30v36H0zM0 14h60" fill="#fffef7" stroke="#141414" stroke-width="2.5"/><text x="30" y="67" text-anchor="middle" font-size="13.5">Real estate</text></g>
+<g transform="translate(260 154)"><path d="M0 0h23l7 7h30v36H0z" transform="translate(4 4)" fill="#141414"/><path d="M0 0h23l7 7h30v36H0zM0 14h60" fill="#fffef7" stroke="#141414" stroke-width="2.5"/><text x="30" y="67" text-anchor="middle" font-size="13.5">Travel</text></g>
+<g transform="translate(364 154)"><path d="M0 0h23l7 7h30v36H0z" transform="translate(4 4)" fill="#141414"/><path d="M0 0h23l7 7h30v36H0zM0 14h60" fill="#fffef7" stroke="#141414" stroke-width="2.5"/><text x="30" y="67" text-anchor="middle" font-size="13.5">Trade</text></g>
+<path class="cur" d="M427 104v30l7.5-6.5 5 11.5 6-2.5-5-11.5h10z" fill="#141414" stroke="#fffef7" stroke-width="2"/>
+</svg>

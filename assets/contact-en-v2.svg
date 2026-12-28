@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="272" viewBox="0 0 480 272">
+<title>Contact me on emachuca.me</title>
+<style>text{font-family:monospace;font-weight:bold;fill:#141414}.d{animation:t 2.4s step-end infinite}.d2{animation-delay:.3s}.d3{animation-delay:.6s}@keyframes t{0%{opacity:.2}30%,100%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#dddcd4"/><path d="M0 0h2v2H0zM2 2h2v2H2z" fill="#999a95"/></pattern></defs>
+<rect x="1.5" y="1.5" width="477" height="269" rx="8" fill="url(#dots)" stroke="#141414" stroke-width="2.5"/>
+<g stroke="#141414" fill="#fffef7"><rect x="25" y="23" width="436" height="232" fill="#141414" stroke-width="2.5"/><rect x="20" y="18" width="436" height="232" stroke-width="2.5"/><rect x="27" y="25" width="422" height="218" stroke-width="4"/></g>
+<path transform="translate(42 122) scale(.7143)" d="M7 0h98v7h-98zM0 7h7v7h-7zM105 7h7v7h-7zM0 14h7v7h-7zM14 14h84v7h-84zM105 14h7v7h-7zM0 21h7v7h-7zM14 21h7v7h-7zM91 21h7v7h-7zM105 21h7v7h-7zM0 28h7v7h-7zM14 28h7v7h-7zM35 28h7v7h-7zM70 28h7v7h-7zM91 28h7v7h-7zM105 28h7v7h-7zM0 35h7v7h-7zM14 35h7v7h-7zM35 35h7v7h-7zM70 35h7v7h-7zM91 35h7v7h-7zM105 35h7v7h-7zM0 42h7v7h-7zM14 42h7v7h-7zM91 42h7v7h-7zM105 42h7v7h-7zM0 49h7v7h-7zM14 49h7v7h-7zM28 49h7v7h-7zM77 49h7v7h-7zM91 49h7v7h-7zM105 49h7v7h-7zM0 56h7v7h-7zM14 56h7v7h-7zM35 56h42v7h-42zM91 56h7v7h-7zM105 56h7v7h-7zM0 63h7v7h-7zM14 63h7v7h-7zM91 63h7v7h-7zM105 63h7v7h-7zM0 70h7v7h-7zM14 70h84v7h-84zM105 70h7v7h-7zM0 77h7v7h-7zM105 77h7v7h-7zM0 84h7v7h-7zM14 84h7v7h-7zM63 84h35v7h-35zM105 84h7v7h-7zM0 91h7v7h-7zM105 91h7v7h-7zM7 98h98v7h-98zM14 105h7v7h-7zM91 105h7v7h-7zM14 112h84v7h-84z" fill="#141414"/>
+<path d="M66 62h60v32h-36l-12 12v-12h-12z" fill="#fffef7" stroke="#141414" stroke-width="2.5"/>
+<g fill="#141414"><path class="d" d="M78 75h7v7h-7z"/><path class="d d2" d="M92.5 75h7v7h-7z"/><path class="d d3" d="M107 75h7v7h-7z"/></g>
+<text x="144" y="73" font-size="30" letter-spacing="-.5">Have a project</text>
+<text x="144" y="106" font-size="30" letter-spacing="-.5">in mind?</text>
+<text x="145" y="136" font-size="17">I work remotely,</text>
+<text x="145" y="158" font-size="17">in English or Spanish.</text>
+<rect x="262" y="178" width="172" height="50" rx="12" fill="#fffef7" stroke="#141414" stroke-width="4"/>
+<rect class="btn" x="267" y="183" width="162" height="40" rx="8" fill="#fffef7" stroke="#141414" stroke-width="2"/>
+<text class="lbl" x="348.0" y="208.6" text-anchor="middle" font-size="17">Get in touch</text>
+</svg>
