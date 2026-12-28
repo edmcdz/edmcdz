@@ -1,49 +1,72 @@
-[![Edgar M. — Web Developer, Tijuana, México](assets/desktop-v2.svg)](https://emachuca.me/en/)
+[![Edgar Machuca, web designer and developer in Tijuana, B.C.](assets/banner-v3.svg)](https://emachuca.me/en/)
 
-<p align="center">
-  <a href="https://emachuca.me/en/">Portfolio</a> · <a href="https://emachuca.me/">Portafolio</a> · <a href="https://emachuca.me/en/#contact">Contact</a> · <a href="https://emachuca.me/#contacto">Contacto</a>
+> If the platform can’t do it, I code it.
+
+I’m Edgar, a web designer and developer in Tijuana, right next to San Diego. For 10+ years I’ve built websites, online stores and custom web apps for businesses in the US and Mexico, with more than 30 sites launched.
+
+You work directly with me, from the first idea to launch day. I work on Pacific time, in English or Spanish.
+
+### Selected work
+
+Most of my client code is private, but the sites are live.
+
+- [**Tijuana en Cifras**](https://tijuanaencifras.org/): turns a city budget published in hard-to-read PDFs into 5,154 searchable lines, with open data in CSV.<br><sub>Design, custom code and AI data analysis</sub>
+- [**DoYourStuff**](https://doyourstuff.com/): a to-do list with a timer that shows where your day goes, no account needed.<br><sub>Design and custom code, with AI assistance</sub>
+- [**ALUR Arquitectos**](https://alur-arquitectos.com/): an architecture portfolio of 37 projects that the studio manages from a private login.<br><sub>Design and custom code on Cloudflare</sub>
+- [**Baterías México**](https://bateriasmexico.com/): helps drivers find the right battery among 110+ products, and the nearest of 14 branches.<br><sub>WordPress and WooCommerce development</sub>
+- [**Marco Antonio Regil**](https://marcoantonioregil.com/): podcast, courses and talks of a TV host and speaker, in one place.<br><sub>WordPress development with a custom theme</sub>
+
+### What I work with
+
+- **Business websites:** WordPress, PHP, JavaScript
+- **Online stores:** WooCommerce, Shopify, Stripe
+- **Web apps with their own admin panel:** Cloudflare Workers, REST APIs
+- **Courses and memberships:** WordPress, LearnDash
+- **Email campaigns:** Brevo, Mailchimp
+
+I also take care of the domain, hosting, speed and SEO.
+
+<p>
+  <a href="https://emachuca.me/en/contact/"><img src="assets/quote-en.svg" alt="Get a quote for my project" height="52"></a>
+  <a href="https://emachuca.me/en/work/"><img src="assets/work-en.svg" alt="See all projects" height="52"></a>
 </p>
-
-> If the platform can’t do it, I build it.
-
-I’ve spent 10+ years designing and building websites for businesses in Mexico and the US. Across 30+ launches, my work has ranged from architecture portfolios to online stores and course platforms.
-
-I build tools around the way people work. Bookstores can track sales and inventory in one place, magazine writers can submit articles for editorial approval, and creative professionals can update their portfolios one project at a time.
 
 <details>
 <summary><strong>Leer en español</strong></summary>
 
+<br>
+
 > Si la plataforma no lo hace, lo programo.
 
-Llevo más de 10 años diseñando y desarrollando sitios para negocios de México y Estados Unidos. He publicado más de 30 sitios, desde portafolios de arquitectura hasta tiendas en línea y plataformas de cursos.
+Soy Edgar, diseñador y desarrollador web en Tijuana. Desde hace más de 10 años creo páginas web, tiendas en línea y aplicaciones a la medida para negocios de México y Estados Unidos, y llevo más de 30 sitios publicados.
 
-Diseño herramientas a la medida de quienes las usan. En una librería, el equipo puede gestionar ventas e inventario desde un mismo panel. En una revista digital, los autores suben sus artículos y los editores los revisan y aprueban antes de publicarlos. Y en un portafolio profesional, cada proyecto se puede actualizar en unos cuantos clics.
+Trabajas directamente conmigo, desde la primera idea hasta la publicación, en español o en inglés.
 
-**Qué hago:** sitios para empresas, tiendas en línea, aplicaciones web con panel de administración propio, plataformas de membresía y cursos, campañas de correo, velocidad y SEO. También me encargo del dominio y el hospedaje.
+### Proyectos seleccionados
 
-<p align="center">
-  <a href="https://emachuca.me/#portafolio"><img src="assets/portfolio-es-v2.svg" alt="Ve mi portafolio completo en emachuca.me: más de 30 sitios publicados" width="418"></a>
-  <a href="https://emachuca.me/#contacto"><img src="assets/contact-es-v2.svg" alt="¿Tienes un proyecto en mente? Escríbeme desde emachuca.me" width="418"></a>
+Casi todo el código de mis clientes es privado, pero los sitios están en línea.
+
+- [**Tijuana en Cifras**](https://tijuanaencifras.org/): convierte el presupuesto de la ciudad, publicado en PDF difíciles de leer, en 5,154 renglones que se pueden buscar, con datos abiertos en CSV.<br><sub>Diseño, código propio y análisis de datos con IA</sub>
+- [**DoYourStuff**](https://doyourstuff.com/): lista de tareas con cronómetro para saber en qué se va el día, sin crear cuenta.<br><sub>Diseño y código propio, con apoyo de IA</sub>
+- [**ALUR Arquitectos**](https://alur-arquitectos.com/): portafolio de arquitectura con 37 proyectos, que el despacho administra desde un acceso privado.<br><sub>Diseño y código propio sobre Cloudflare</sub>
+- [**Baterías México**](https://bateriasmexico.com/): ayuda a encontrar la batería correcta entre más de 110 productos y la más cercana de 14 sucursales.<br><sub>Desarrollo en WordPress y WooCommerce</sub>
+- [**Marco Antonio Regil**](https://marcoantonioregil.com/): reúne el pódcast, los cursos y las conferencias del conductor.<br><sub>Desarrollo en WordPress con tema a la medida</sub>
+
+### Con qué trabajo
+
+- **Sitios para empresas:** WordPress, PHP, JavaScript
+- **Tiendas en línea:** WooCommerce, Shopify, Stripe
+- **Aplicaciones web con panel propio:** Cloudflare Workers, REST APIs
+- **Cursos y membresías:** WordPress, LearnDash
+- **Campañas de correo:** Brevo, Mailchimp
+
+También me encargo del dominio, el hospedaje, la velocidad y el SEO.
+
+<p>
+  <a href="https://emachuca.me/contacto/"><img src="assets/quote-es.svg" alt="Cotizar mi proyecto" height="52"></a>
+  <a href="https://emachuca.me/proyectos/"><img src="assets/work-es.svg" alt="Ver todos los proyectos" height="52"></a>
 </p>
 
 </details>
 
-### About this developer
-
-| What I build | Tools I use |
-| --- | --- |
-| Business websites & custom plugins | `WordPress` `PHP` `JavaScript` `ACF` |
-| Online stores & checkout flows | `WooCommerce` `Shopify` `Stripe` |
-| Web apps with their own admin panel | `Cloudflare Workers` `REST APIs` |
-| Membership & online course platforms | `WordPress` |
-| Email campaigns & automations | `Brevo` `Mailchimp` |
-| Speed, SEO & measurement | `Google Analytics` |
-
-<p align="center">
-  <a href="https://emachuca.me/en/#work"><img src="assets/portfolio-en-v2.svg" alt="Open my full portfolio on emachuca.me: 30+ sites launched" width="418"></a>
-  <a href="https://emachuca.me/en/#contact"><img src="assets/contact-en-v2.svg" alt="Have a project in mind? Get in touch on emachuca.me" width="418"></a>
-</p>
-
----
-
-<p align="center"><sub>There’s a hidden surprise on <a href="https://emachuca.me/">my site</a>. Try typing <kbd>mac</kbd>.</sub></p>
+<sub>There’s a hidden surprise on <a href="https://emachuca.me/en/">my site</a>. Try typing <kbd>mac</kbd>.</sub>
