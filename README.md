@@ -37,7 +37,7 @@ Soy diseñador y desarrollador web en Tijuana. En más de 10 años he publicado 
 
 <p>
   <a href="https://emachuca.me/proyectos/"><img src="assets/work-es.svg" alt="Ver mis proyectos" height="52"></a>
-  <a href="https://emachuca.me/contacto/"><img src="assets/quote-es.svg" alt="Cotizar mi proyecto" height="52"></a>
+  <a href="https://emachuca.me/contacto/"><img src="assets/quote-es.svg" alt="Cotizar proyecto" height="52"></a>
 </p>
 
 ### Qué he construido
