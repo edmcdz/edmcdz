@@ -1,35 +1,30 @@
-[![Edgar Machuca, web designer and developer in Tijuana, B.C.](assets/banner-v3.svg)](https://emachuca.me/en/)
+[![If the platform can’t do it, I code it. Go to emachuca.me](assets/banner-v4.svg)](https://emachuca.me/en/)
 
-> If the platform can’t do it, I code it.
-
-I’m Edgar, a web designer and developer in Tijuana, right next to San Diego. For 10+ years I’ve built websites, online stores and custom web apps for businesses in the US and Mexico, with more than 30 sites launched.
-
-You work directly with me, from the first idea to launch day. I work on Pacific time, in English or Spanish.
-
-### Selected work
-
-Most of my client code is private, but the sites are live.
-
-- [**Tijuana en Cifras**](https://tijuanaencifras.org/): turns a city budget published in hard-to-read PDFs into 5,154 searchable lines, with open data in CSV.<br><sub>Design, custom code and AI data analysis</sub>
-- [**DoYourStuff**](https://doyourstuff.com/): a to-do list with a timer that shows where your day goes, no account needed.<br><sub>Design and custom code, with AI assistance</sub>
-- [**ALUR Arquitectos**](https://alur-arquitectos.com/): an architecture portfolio of 37 projects that the studio manages from a private login.<br><sub>Design and custom code on Cloudflare</sub>
-- [**Baterías México**](https://bateriasmexico.com/): helps drivers find the right battery among 110+ products, and the nearest of 14 branches.<br><sub>WordPress and WooCommerce development</sub>
-- [**Marco Antonio Regil**](https://marcoantonioregil.com/): podcast, courses and talks of a TV host and speaker, in one place.<br><sub>WordPress development with a custom theme</sub>
-
-### What I work with
-
-- **Business websites:** WordPress, PHP, JavaScript
-- **Online stores:** WooCommerce, Shopify, Stripe
-- **Web apps with their own admin panel:** Cloudflare Workers, REST APIs
-- **Courses and memberships:** WordPress, LearnDash
-- **Email campaigns:** Brevo, Mailchimp
-
-I also take care of the domain, hosting, speed and SEO.
+I’m a web designer and developer in Tijuana, right next to San Diego. In 10+ years I’ve launched more than 30 sites for businesses in the US and Mexico. Most of my code is in 40+ private repositories, so here’s a look inside.
 
 <p>
+  <a href="https://emachuca.me/en/work/"><img src="assets/work-en.svg" alt="See my work" height="52"></a>
   <a href="https://emachuca.me/en/contact/"><img src="assets/quote-en.svg" alt="Get a quote for my project" height="52"></a>
-  <a href="https://emachuca.me/en/work/"><img src="assets/work-en.svg" alt="See all projects" height="52"></a>
 </p>
+
+### What I’ve built
+
+- **A full site on Cloudflare, with its own admin panel.** Server-rendered with TypeScript and Hono on Workers, using D1 for content, R2 for media and KV for cache. It replaced a WordPress site: I migrated the content and redirected the old URLs.
+- **The CRM I run my business on.** Leads, quotes, invoices, projects and renewals on Workers and D1. Stripe payments are confirmed by signed webhooks, and automated tests cover billing.
+- **WordPress plugins and themes.** Custom Elementor widgets, a point of sale for WooCommerce, and a CSV importer that enrolls students in LearnDash courses in batches, with a dry run first.
+- **A desktop app for Mexican tax invoices.** Built with Electron. It reads CFDI XML files, reconciles them with bank statements and exports audit reports, all on the user’s computer.
+
+### Open source
+
+- [**tijuana-en-cifras**](https://github.com/edmcdz/tijuana-en-cifras): turns the city budget PDFs into a searchable explorer and open data in CSV and JSON. Python extracts the data and the site is static. [See it live](https://tijuanaencifras.org/)
+- [**doyourstuff-app**](https://github.com/edmcdz/doyourstuff-app): a daily task tracker with a timer on every task. Plain JavaScript, no framework, no build step, works offline. [See it live](https://doyourstuff.com/?lang=en)
+
+### Stack
+
+- **Languages:** `PHP` `JavaScript` `TypeScript` `Python` `SQL`
+- **CMS & stores:** `WordPress` `WooCommerce` `Elementor` `LearnDash` `Shopify`
+- **Platform:** `Cloudflare Workers` `D1` `R2` `KV` `Hono`
+- **Integrations:** `Stripe` `Brevo` `Mailchimp` `REST APIs`
 
 <details>
 <summary><strong>Leer en español</strong></summary>
@@ -38,34 +33,24 @@ I also take care of the domain, hosting, speed and SEO.
 
 > Si la plataforma no lo hace, lo programo.
 
-Soy Edgar, diseñador y desarrollador web en Tijuana. Desde hace más de 10 años creo páginas web, tiendas en línea y aplicaciones a la medida para negocios de México y Estados Unidos, y llevo más de 30 sitios publicados.
-
-Trabajas directamente conmigo, desde la primera idea hasta la publicación, en español o en inglés.
-
-### Proyectos seleccionados
-
-Casi todo el código de mis clientes es privado, pero los sitios están en línea.
-
-- [**Tijuana en Cifras**](https://tijuanaencifras.org/): convierte el presupuesto de la ciudad, publicado en PDF difíciles de leer, en 5,154 renglones que se pueden buscar, con datos abiertos en CSV.<br><sub>Diseño, código propio y análisis de datos con IA</sub>
-- [**DoYourStuff**](https://doyourstuff.com/): lista de tareas con cronómetro para saber en qué se va el día, sin crear cuenta.<br><sub>Diseño y código propio, con apoyo de IA</sub>
-- [**ALUR Arquitectos**](https://alur-arquitectos.com/): portafolio de arquitectura con 37 proyectos, que el despacho administra desde un acceso privado.<br><sub>Diseño y código propio sobre Cloudflare</sub>
-- [**Baterías México**](https://bateriasmexico.com/): ayuda a encontrar la batería correcta entre más de 110 productos y la más cercana de 14 sucursales.<br><sub>Desarrollo en WordPress y WooCommerce</sub>
-- [**Marco Antonio Regil**](https://marcoantonioregil.com/): reúne el pódcast, los cursos y las conferencias del conductor.<br><sub>Desarrollo en WordPress con tema a la medida</sub>
-
-### Con qué trabajo
-
-- **Sitios para empresas:** WordPress, PHP, JavaScript
-- **Tiendas en línea:** WooCommerce, Shopify, Stripe
-- **Aplicaciones web con panel propio:** Cloudflare Workers, REST APIs
-- **Cursos y membresías:** WordPress, LearnDash
-- **Campañas de correo:** Brevo, Mailchimp
-
-También me encargo del dominio, el hospedaje, la velocidad y el SEO.
+Soy diseñador y desarrollador web en Tijuana. En más de 10 años he publicado más de 30 sitios para negocios de México y Estados Unidos. Casi todo mi código está en más de 40 repositorios privados, así que aquí te cuento qué hay adentro.
 
 <p>
+  <a href="https://emachuca.me/proyectos/"><img src="assets/work-es.svg" alt="Ver mis proyectos" height="52"></a>
   <a href="https://emachuca.me/contacto/"><img src="assets/quote-es.svg" alt="Cotizar mi proyecto" height="52"></a>
-  <a href="https://emachuca.me/proyectos/"><img src="assets/work-es.svg" alt="Ver todos los proyectos" height="52"></a>
 </p>
+
+### Qué he construido
+
+- **Un sitio completo en Cloudflare, con su propio panel de administración.** El servidor genera las páginas con TypeScript y Hono sobre Workers, con D1 para el contenido, R2 para los archivos y KV para la caché. Reemplazó un sitio en WordPress: migré el contenido y redirigí las direcciones anteriores.
+- **El CRM con el que administro mi negocio.** Prospectos, cotizaciones, facturas, proyectos y renovaciones sobre Workers y D1. Los pagos de Stripe se confirman con webhooks firmados y la cobranza tiene pruebas automáticas.
+- **Plugins y temas de WordPress.** Widgets propios para Elementor, un punto de venta para WooCommerce y un importador que inscribe alumnos en cursos de LearnDash desde un CSV, por lotes y con simulación previa.
+- **Una aplicación de escritorio para facturas del SAT.** Hecha con Electron. Lee los XML de los CFDI, los concilia con los estados de cuenta y exporta reportes para auditoría, todo en la computadora del usuario.
+
+### Código abierto
+
+- [**tijuana-en-cifras**](https://github.com/edmcdz/tijuana-en-cifras): convierte los PDF del presupuesto municipal en un explorador con buscador y datos abiertos en CSV y JSON. Python extrae los datos y el sitio es estático. [Ver el sitio](https://tijuanaencifras.org/)
+- [**doyourstuff-app**](https://github.com/edmcdz/doyourstuff-app): lista de tareas diaria con cronómetro en cada tarea. JavaScript puro, sin framework ni compilación, y funciona sin conexión. [Ver el sitio](https://doyourstuff.com/?lang=es)
 
 </details>
 
