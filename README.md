@@ -4,7 +4,7 @@ I’m a web designer and developer in Tijuana, right next to San Diego. In 10+ y
 
 <p>
   <a href="https://emachuca.me/en/work/"><img src="assets/work-en.svg" alt="See my work" height="52"></a>
-  <a href="https://emachuca.me/en/contact/"><img src="assets/quote-en.svg" alt="Get a quote for my project" height="52"></a>
+  <a href="https://emachuca.me/en/contact/"><img src="assets/quote-en.svg" alt="Get a quote" height="52"></a>
 </p>
 
 ### What I’ve built
@@ -37,7 +37,7 @@ Soy diseñador y desarrollador web en Tijuana. En más de 10 años he publicado 
 
 <p>
   <a href="https://emachuca.me/proyectos/"><img src="assets/work-es.svg" alt="Ver mis proyectos" height="52"></a>
-  <a href="https://emachuca.me/contacto/"><img src="assets/quote-es.svg" alt="Cotizar mi proyecto" height="52"></a>
+  <a href="https://emachuca.me/contacto/"><img src="assets/quote-es.svg" alt="Cotizar proyecto" height="52"></a>
 </p>
 
 ### Qué he construido
